@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: securitylab
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/securitylab
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: validate      # Flyway هو المسؤول عن الجدول، وHibernate يتحقق فقط
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
