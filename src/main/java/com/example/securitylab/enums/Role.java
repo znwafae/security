@@ -1,4 +1,4 @@
-package com.example.securitylab.enum;
+package com.example.securitylab.enums;
 
 public enum Role {
     USER,

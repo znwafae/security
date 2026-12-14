@@ -1,0 +1,5 @@
+/home/ouzouini/Desktop/securitylab/src/main/java/com/example/securitylab/SecuritylabApplication.java
+/home/ouzouini/Desktop/securitylab/src/main/java/com/example/securitylab/controller/UserController.java
+/home/ouzouini/Desktop/securitylab/src/main/java/com/example/securitylab/entity/User.java
+/home/ouzouini/Desktop/securitylab/src/main/java/com/example/securitylab/enums/Role.java
+/home/ouzouini/Desktop/securitylab/src/main/java/com/example/securitylab/repository/UserRepository.java
